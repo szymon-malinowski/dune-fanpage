@@ -27,9 +27,16 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 - Introduction to the cinematic universe
 - Entries for the 1984 film, *Dune: Part One* (2021), and *Dune: Part Two* (2024)
 
+### Frank Herbert (`/frank-herbert`)
+
+- Dedicated author biography page
+- Editorial portrait panel and timeline dates
+- Overview of Herbert’s ecological, political, and mythic concerns
+- Closing themes: ecology, politics, myth, and consequence
+
 ## Design principles
 
-- Use a warm Arrakis-inspired palette: sand, rust, spice, and deep charcoal.
+- Use a sun-bleached Arrakis palette: pale sand, ochre, rust, spice brown, and deep charcoal.
 - Pair expressive serif headlines with compact uppercase metadata.
 - Use generous spacing and clear hierarchy so the site feels like a curated archive.
 - Keep body copy readable at 16px or larger where practical.
@@ -40,7 +47,9 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 
 - React and TypeScript
 - Vite for development and production builds
-- TanStack Router for route composition
+- TanStack Router file-based routes under `src/routes`
+- Generated TanStack route tree through the Vite router plugin
+- Atomic component structure under `src/components/atoms`, `molecules`, and `organisms`
 - Tailwind CSS and DaisyUI available for utility and component styling
 - Production build must pass with `npm run build`
 

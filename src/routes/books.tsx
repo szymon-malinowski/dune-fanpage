@@ -1,0 +1,5 @@
+import { createFileRoute } from '@tanstack/react-router'
+import { ArchivePage } from '../components/organisms/PageShell'
+
+export const Route = createFileRoute('/books')({ component: BooksPage })
+function BooksPage() { return <ArchivePage kicker="The written universe" title="The books."><p className="lead">Six novels by Frank Herbert form the heart of the saga. Start with the original, then follow the ripple of consequence across generations.</p><div className="long-list"><article><span>01</span><div><small>1965</small><h2>Dune</h2><p>The desert planet Arrakis becomes the stage for a story of power, prophecy, and survival.</p></div><span>↗</span></article><article><span>02</span><div><small>1969</small><h2>Dune Messiah</h2><p>The empire has been won. Now Paul Atreides must face the cost of his legend.</p></div><span>↗</span></article><article><span>03</span><div><small>1976</small><h2>Children of Dune</h2><p>A new generation walks the path of prophecy as the desert changes forever.</p></div><span>↗</span></article></div></ArchivePage> }

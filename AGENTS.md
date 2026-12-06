@@ -10,11 +10,17 @@ Run `npm install` after cloning, then use `npm run dev` for local work. Run `npm
 
 ## Routing
 
-Routes are defined in `src/main.tsx` with TanStack Router. Add new pages to the route tree and add a navigation entry when the page is part of the primary site experience.
+Routes use TanStack Router’s file-based convention under `src/routes`. Add a route module with `createFileRoute`, and let the TanStack Router Vite plugin regenerate `src/routeTree.gen.ts`. Do not define application routes in `src/main.tsx`.
+
+The current primary routes are `/`, `/books`, `/films`, and `/frank-herbert`.
+
+## Components
+
+Use the atomic structure under `src/components`: `atoms` for primitives, `molecules` for small compositions, and `organisms` for page-level composition such as shells and headers. Prefer extending these shared layers over duplicating markup in route modules.
 
 ## Styling
 
-Global styling lives in `src/index.css`. Tailwind CSS and DaisyUI are installed and configured through `vite.config.ts`; preserve the existing desert/editorial visual language when adding components.
+Global styling lives in `src/index.css`. Tailwind CSS and DaisyUI are installed and configured through `vite.config.ts`; preserve the existing sun-bleached Arrakis desert/editorial visual language when adding components.
 
 ## Content
 
