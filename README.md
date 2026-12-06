@@ -17,7 +17,7 @@ A fan page dedicated to the world of *Dune* and the work of Frank Herbert. The s
 | Route | Purpose |
 | --- | --- |
 | `/` | Landing page with the Dune Archive introduction, core saga, quote, and film feature |
-| `/books` | Overview of the core Frank Herbert book saga |
+| `/books` | All six novels in Frank Herbert’s original Dune sequence, plus a note about the expanded universe |
 | `/films` | Overview of the major Dune film adaptations |
 | `/frank-herbert` | Biography and creative themes of the author |
 

@@ -19,8 +19,9 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 ### Books (`/books`)
 
 - Editorial introduction to Frank Herbert’s written universe
-- List layout for the core saga entries
+- List layout for all six novels in Frank Herbert’s original sequence: *Dune*, *Dune Messiah*, *Children of Dune*, *God Emperor of Dune*, *Heretics of Dune*, and *Chapterhouse: Dune*
 - Year, title, summary, and archive affordance for each entry
+- Annotation distinguishing the original sequence from later novels by Brian Herbert, written with Kevin J. Anderson
 
 ### Films (`/films`)
 

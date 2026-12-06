@@ -2,4 +2,16 @@ import { createFileRoute } from '@tanstack/react-router'
 import { ArchivePage } from '../components/organisms/PageShell'
 
 export const Route = createFileRoute('/books')({ component: BooksPage })
-function BooksPage() { return <ArchivePage kicker="The written universe" title="The books."><p className="lead">Six novels by Frank Herbert form the heart of the saga. Start with the original, then follow the ripple of consequence across generations.</p><div className="long-list"><article><span>01</span><div><small>1965</small><h2>Dune</h2><p>The desert planet Arrakis becomes the stage for a story of power, prophecy, and survival.</p></div><span>↗</span></article><article><span>02</span><div><small>1969</small><h2>Dune Messiah</h2><p>The empire has been won. Now Paul Atreides must face the cost of his legend.</p></div><span>↗</span></article><article><span>03</span><div><small>1976</small><h2>Children of Dune</h2><p>A new generation walks the path of prophecy as the desert changes forever.</p></div><span>↗</span></article></div></ArchivePage> }
+
+const books = [
+  ['01', 'Dune', '1965', 'The desert planet Arrakis becomes the stage for a story of power, prophecy, and survival.'],
+  ['02', 'Dune Messiah', '1969', 'The empire has been won. Now Paul Atreides must face the cost of his legend.'],
+  ['03', 'Children of Dune', '1976', 'A new generation walks the path of prophecy as the desert changes forever.'],
+  ['04', 'God Emperor of Dune', '1981', 'Thousands of years later, the golden path rests in the hands of one impossible ruler.'],
+  ['05', 'Heretics of Dune', '1984', 'The old order has fallen, and the scattered worlds return to the center of the story.'],
+  ['06', 'Chapterhouse: Dune', '1985', 'The Bene Gesserit make their final stand as a new threat rises beyond their sight.'],
+]
+
+function BooksPage() {
+  return <ArchivePage kicker="The written universe" title="The books."><p className="lead">Frank Herbert’s six-novel sequence is the heart of the saga. Read the original chronicle in publication order, from the first vision of Arrakis to the unfinished edge of its future.</p><div className="long-list">{books.map(([number, title, year, description]) => <article key={title}><span>{number}</span><div><small>{year}</small><h2>{title}</h2><p>{description}</p></div><span>↗</span></article>)}</div><aside className="author-note"><small>Beyond the original sequence</small><h2>More stories in the Imperium.</h2><p>After Frank Herbert’s death, his son Brian Herbert, working with Kevin J. Anderson, wrote additional novels set in the Dune universe. These include the prequel trilogies <em>Prelude to Dune</em> and <em>Legends of Dune</em>, as well as later books that continue and expand the saga.</p><p className="note-caption">A separate shelf for the expanded universe — distinct from Frank Herbert’s six original novels.</p></aside></ArchivePage>
+}
