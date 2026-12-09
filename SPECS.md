@@ -44,6 +44,10 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 - Make layouts responsive for narrow screens; navigation collapses to the brand on mobile.
 - Prefer accessible links, headings, and button labels over decorative-only interactions.
 
+## Media policy
+
+The site must avoid official artwork and copyrighted material. Do not use Dune book covers, movie posters, film stills, logos, or promotional imagery. Visuals should be original project artwork, CSS-built illustrations, or clearly licensed assets permitted for portfolio use.
+
 ## Technical requirements
 
 - React and TypeScript

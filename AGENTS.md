@@ -27,3 +27,7 @@ The project uses Tailwind CSS v4 and DaisyUI through `src/index.css` and `vite.c
 ## Content
 
 Keep the tone curious and archival. Avoid presenting fan theories as canon. Use clear summaries and accessible language for visitors who may know the films but have not read the books.
+
+## Media and copyright
+
+Do not add official Dune artwork or copyrighted third-party media. This includes book covers, movie posters, film stills, logos, promotional assets, and images copied from websites. Use original project artwork, CSS illustrations, or assets with a clear license that permits portfolio use. When in doubt, leave the asset out.
