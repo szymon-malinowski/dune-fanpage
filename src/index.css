@@ -38,12 +38,17 @@
 :root { font-family: Georgia, ui-serif, serif; }
 body { min-width: 320px; background: var(--color-base-100); color: var(--color-base-content); }
 button, a { transition: opacity .2s ease, background-color .2s ease, color .2s ease; }
+.navbar-start,.navbar-center,.navbar-end { display:flex; align-items:center; }
+.brand { display:flex; align-items:center; gap:.5rem; line-height:.9; white-space:nowrap; font-size:.8rem; letter-spacing:.08em; }
+.brand i { display:block; font-size:.65rem; letter-spacing:.16em; font-style:italic; }
+.brand-mark { font-size:1.15rem; }
 .theme-toggle { min-width:7rem; border:2px solid var(--color-accent); color:var(--color-accent-content); font-weight:700; }
 .hero { display:block; min-height:0; padding:1.25rem 5vw 0; overflow:hidden; }
 .hero-copy { grid-column:2; grid-row:1; display:flex; flex-direction:column; justify-content:center; min-width:0; padding:5rem 0 5rem 3rem; position:relative; z-index:5; color:var(--color-base-content) !important; }
 .hero-copy .eyebrow,.hero-copy h1,.hero-copy .hero-text,.hero-copy .actions { display:block; visibility:visible; opacity:1; }
 .hero-copy h1 { color:var(--color-base-content) !important; }
 .hero-copy .hero-text { color:var(--color-base-content) !important; }
+.actions { display:flex !important; flex-wrap:wrap; align-items:center; gap:1.5rem; margin-top:2rem; }
 .hero h1,.inner-page h1 { font-size:clamp(3.5rem,8vw,7rem); line-height:.9; letter-spacing:-.07em; font-weight:400; }
 .hero h1 em,h2 em { color:var(--color-secondary); }
 .hero-text,.intro-copy,.film-copy p:not(.eyebrow),.long-list p,.film-list p,.lead,.author-copy p:not(.lead) { max-width:40rem; line-height:1.75; opacity:.78; }
