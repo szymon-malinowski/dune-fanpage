@@ -19,28 +19,42 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 ### Books (`/books`)
 
 - Editorial introduction to Frank Herbert’s written universe
-- List layout for the core saga entries
+- List layout for all six novels in Frank Herbert’s original sequence: *Dune*, *Dune Messiah*, *Children of Dune*, *God Emperor of Dune*, *Heretics of Dune*, and *Chapterhouse: Dune*
 - Year, title, summary, and archive affordance for each entry
+- Annotation distinguishing the original sequence from later novels by Brian Herbert, written with Kevin J. Anderson
 
 ### Films (`/films`)
 
 - Introduction to the cinematic universe
 - Entries for the 1984 film, *Dune: Part One* (2021), and *Dune: Part Two* (2024)
 
+### Frank Herbert (`/frank-herbert`)
+
+- Dedicated author biography page
+- Editorial portrait panel and timeline dates
+- Overview of Herbert’s ecological, political, and mythic concerns
+- Closing themes: ecology, politics, myth, and consequence
+
 ## Design principles
 
-- Use a warm Arrakis-inspired palette: sand, rust, spice, and deep charcoal.
+- Use a sun-bleached Arrakis palette: pale sand, ochre, rust, spice brown, and deep charcoal.
 - Pair expressive serif headlines with compact uppercase metadata.
 - Use generous spacing and clear hierarchy so the site feels like a curated archive.
 - Keep body copy readable at 16px or larger where practical.
 - Make layouts responsive for narrow screens; navigation collapses to the brand on mobile.
 - Prefer accessible links, headings, and button labels over decorative-only interactions.
 
+## Media policy
+
+The site must avoid official artwork and copyrighted material. Do not use Dune book covers, movie posters, film stills, logos, or promotional imagery. The page visuals are AI-generated original artwork commissioned for this project; prompts must avoid recognizable franchise symbols, characters, logos, and copied compositions. Visuals should otherwise be original project artwork, CSS-built illustrations, or clearly licensed assets permitted for portfolio use.
+
 ## Technical requirements
 
 - React and TypeScript
 - Vite for development and production builds
-- TanStack Router for route composition
+- TanStack Router file-based routes under `src/routes`
+- Generated TanStack route tree through the Vite router plugin
+- Atomic component structure under `src/components/atoms`, `molecules`, and `organisms`
 - Tailwind CSS and DaisyUI available for utility and component styling
 - Production build must pass with `npm run build`
 

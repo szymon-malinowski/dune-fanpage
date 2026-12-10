@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Sand dune</title>
+  <desc id="desc">A stylized sand dune beneath a desert sun</desc>
+  <rect width="64" height="64" rx="14" fill="#3b251b"/>
+  <circle cx="46" cy="19" r="9" fill="#f0ae6a"/>
+  <path d="M0 49c9-1 16-6 22-14 5-7 11-11 19-11 8 0 15 4 23 12v28H0Z" fill="#d58b4c"/>
+  <path d="M0 55c11-2 19-6 26-13 6-6 12-8 19-8 7 0 13 3 19 8v22H0Z" fill="#9a512e"/>
+  <path d="M7 51c9-1 16-4 22-10 5-5 10-7 16-7" fill="none" stroke="#ffe0a2" stroke-linecap="round" stroke-width="2" opacity=".8"/>
+</svg>
