@@ -83,7 +83,7 @@ The project uses DaisyUI with Tailwind CSS v4 and two custom themes: `dune` for 
 
 ## Media policy
 
-This portfolio project intentionally avoids official Dune artwork and copyrighted third-party material. Do not add book covers, movie posters, film stills, logos, promotional images, or downloaded web images. Use original artwork, generated artwork created for this project, CSS illustrations, or assets with a clear license that permits this use.
+This portfolio project intentionally avoids official Dune artwork and copyrighted third-party material. Do not add book covers, movie posters, film stills, logos, promotional images, or downloaded web images. The current home, books, films, and author visuals are AI-generated original artwork created specifically for this project. Use original artwork, generated artwork created for this project, CSS illustrations, or assets with a clear license that permits this use.
 
 ## Architecture conventions
 

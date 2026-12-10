@@ -1,5 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { ArchivePage } from '../components/organisms/PageShell'
+import archiveBooks from '../assets/dune-archive-books.png'
 
 export const Route = createFileRoute('/books')({ component: BooksPage })
 
@@ -13,5 +14,5 @@ const books = [
 ]
 
 function BooksPage() {
-  return <ArchivePage kicker="The written universe" title="The books."><p className="lead">Frank Herbert’s six-novel sequence is the heart of the saga. Read the original chronicle in publication order, from the first vision of Arrakis to the unfinished edge of its future.</p><div className="long-list">{books.map(([number, title, year, description]) => <article key={title}><span>{number}</span><div><small>{year}</small><h2>{title}</h2><p>{description}</p></div><span>↗</span></article>)}</div><aside className="author-note"><small>Beyond the original sequence</small><h2>More stories in the Imperium.</h2><p>After Frank Herbert’s death, his son Brian Herbert, working with Kevin J. Anderson, wrote additional novels set in the Dune universe. These include the prequel trilogies <em>Prelude to Dune</em> and <em>Legends of Dune</em>, as well as later books that continue and expand the saga.</p><p className="note-caption">A separate shelf for the expanded universe — distinct from Frank Herbert’s six original novels.</p></aside></ArchivePage>
+  return <ArchivePage kicker="The written universe" title="The books."><div className="page-art-wrap"><img className="page-art" src={archiveBooks} alt="Original still life of an open book on desert sand" /></div><p className="lead">Frank Herbert’s six-novel sequence is the heart of the saga. Read the original chronicle in publication order, from the first vision of Arrakis to the unfinished edge of its future.</p><div className="long-list">{books.map(([number, title, year, description]) => <article key={title}><span>{number}</span><div><small>{year}</small><h2>{title}</h2><p>{description}</p></div><span>↗</span></article>)}</div><aside className="author-note"><small>Beyond the original sequence</small><h2>More stories in the Imperium.</h2><p>After Frank Herbert’s death, his son Brian Herbert, working with Kevin J. Anderson, wrote additional novels set in the Dune universe. These include the prequel trilogies <em>Prelude to Dune</em> and <em>Legends of Dune</em>, as well as later books that continue and expand the saga.</p><p className="note-caption">A separate shelf for the expanded universe — distinct from Frank Herbert’s six original novels.</p></aside></ArchivePage>
 }

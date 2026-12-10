@@ -107,3 +107,7 @@ footer { gap:1rem; flex-wrap:wrap; }
   .inner-page { padding:5rem 12vw 8rem; }
   footer { gap:0; flex-wrap:nowrap; }
 }
+
+.page-art-wrap { margin: 2rem 0 3rem; }
+.page-art { display:block; width:100%; max-height:24rem; object-fit:cover; border-radius:.35rem; }
+.author-portrait-image { display:block; width:100%; height:100%; min-height:16rem; object-fit:cover; border-radius:.25rem; }

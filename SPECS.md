@@ -46,7 +46,7 @@ Create an inviting, editorial fan archive for *Dune* readers and film audiences.
 
 ## Media policy
 
-The site must avoid official artwork and copyrighted material. Do not use Dune book covers, movie posters, film stills, logos, or promotional imagery. Visuals should be original project artwork, CSS-built illustrations, or clearly licensed assets permitted for portfolio use.
+The site must avoid official artwork and copyrighted material. Do not use Dune book covers, movie posters, film stills, logos, or promotional imagery. The page visuals are AI-generated original artwork commissioned for this project; prompts must avoid recognizable franchise symbols, characters, logos, and copied compositions. Visuals should otherwise be original project artwork, CSS-built illustrations, or clearly licensed assets permitted for portfolio use.
 
 ## Technical requirements
 

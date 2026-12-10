@@ -30,4 +30,4 @@ Keep the tone curious and archival. Avoid presenting fan theories as canon. Use 
 
 ## Media and copyright
 
-Do not add official Dune artwork or copyrighted third-party media. This includes book covers, movie posters, film stills, logos, promotional assets, and images copied from websites. Use original project artwork, CSS illustrations, or assets with a clear license that permits portfolio use. When in doubt, leave the asset out.
+Do not add official Dune artwork or copyrighted third-party media. This includes book covers, movie posters, film stills, logos, promotional assets, and images copied from websites. The current page artwork is AI-generated specifically for this project and should remain clearly original, with no recognizable franchise symbols, characters, or copied compositions. Use original project artwork, CSS illustrations, or assets with a clear license that permits portfolio use. When in doubt, leave the asset out.

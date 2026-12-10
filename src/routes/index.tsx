@@ -1,8 +1,9 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
 import { BookCard } from '../components/molecules/BookCard'
 import { PageShell } from '../components/organisms/PageShell'
-import arrakisDay from '../assets/arrakis-day.png'
 import arrakisNight from '../assets/arrakis-night.png'
+import archiveHero from '../assets/dune-archive-hero.png'
+const arrakisDay = archiveHero
 
 export const Route = createFileRoute('/')({ component: HomePage })
 const books = [['01', 'Dune', '1965', 'The desert planet Arrakis becomes the stage for a story of power, prophecy, and survival.'], ['02', 'Dune Messiah', '1969', 'The empire has been won. Now Paul Atreides must face the cost of his legend.'], ['03', 'Children of Dune', '1976', 'A new generation walks the path of prophecy as the desert changes forever.']]
